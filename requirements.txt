@@ -1,0 +1,4 @@
+httpx
+pydantic
+beautifulsoup4
+pytest
